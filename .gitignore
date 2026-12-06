@@ -1,0 +1,25 @@
+# Compiled objects & intermediate build files
+src/*.o
+src/*.obj
+*.res
+
+# Python bytecode caches
+tools/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Scratch / editor / OS junk
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.vs/
+build/
+dist/
+
+# Note: ChickenAtor.exe, ChickenAtor.html, and src/assets.bin are kept unignored
+# so the ready-to-play standalone binaries remain part of the repository.
